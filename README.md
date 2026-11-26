@@ -5,7 +5,8 @@
           1か月　2026年9月～10月
 制作人数：12人
 担当箇所
-・スコア上昇によるBGMや背景の変化
+・スコア上昇によるBGMや背景の変化　BackGroundChanger
 ・アイテムの黄色い枠表示
+・ScriptTableObjectを使ったアイテムと敵の管理　DecoItemTable　EnemySpawnTable
 
 その他コードはCodexのコード生成で基盤を作成し、仕様に合うように修正・改良を加えました。
