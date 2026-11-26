@@ -1,0 +1,111 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 858e7a079d9e44abbe0f719d863fbca2, type: 3}
+  m_Name: DecoItemTable
+  m_EditorClassIdentifier: Assembly-CSharp::DecoItemTable
+  entries:
+  - displayName: batto
+    type: -1
+    prefab: {fileID: 1514848006332996680, guid: bd309c30481195a4c90678e0296c7a22, type: 3}
+    normalWeight: 10
+    bgmChangedWeight: 10
+    backgroundChangedWeight: 10
+  - displayName: isu
+    type: 3
+    prefab: {fileID: 3068379310098853426, guid: bb74e4e581de6f74b958a140c150866c, type: 3}
+    normalWeight: 5
+    bgmChangedWeight: 10
+    backgroundChangedWeight: 5
+  - displayName: kyandy
+    type: 1
+    prefab: {fileID: 5130724729532916584, guid: 412e705831d3aec45b0aede98414ffb2, type: 3}
+    normalWeight: 5
+    bgmChangedWeight: 10
+    backgroundChangedWeight: 5
+  - displayName: pampu
+    type: 1
+    prefab: {fileID: 4221184271408155426, guid: 52613f242ae27054ca28c8543f515bf7, type: 3}
+    normalWeight: 5
+    bgmChangedWeight: 10
+    backgroundChangedWeight: 5
+  - displayName: puro
+    type: 3
+    prefab: {fileID: 2976700851031982341, guid: 9b95863764113364987a98fbc67e7521, type: 3}
+    normalWeight: 5
+    bgmChangedWeight: 10
+    backgroundChangedWeight: 5
+  - displayName: safin
+    type: 0
+    prefab: {fileID: 664127823800757489, guid: 48a2d4a74a77d664ea9eb698949e1464, type: 3}
+    normalWeight: 5
+    bgmChangedWeight: 10
+    backgroundChangedWeight: 5
+  - displayName: tenisu
+    type: -1
+    prefab: {fileID: 5383235102364431855, guid: d49bdeba18c3d134cba11eb1b47946b0, type: 3}
+    normalWeight: 5
+    bgmChangedWeight: 5
+    backgroundChangedWeight: 3
+  - displayName: wine
+    type: 2
+    prefab: {fileID: 7061876775787506221, guid: bafc9f195e6cd914998275e6fb3f7fd5, type: 3}
+    normalWeight: 5
+    bgmChangedWeight: 10
+    backgroundChangedWeight: 5
+  - displayName: mizuoke
+    type: -1
+    prefab: {fileID: 3735057693914998125, guid: 3b3f3c71bd0311742ac4464d9512ae5b, type: 3}
+    normalWeight: 5
+    bgmChangedWeight: 5
+    backgroundChangedWeight: 3
+  - displayName: ornametball
+    type: 1
+    prefab: {fileID: 6100000002, guid: a81c37a968a34bd8990b242688fb0546, type: 3}
+    normalWeight: 5
+    bgmChangedWeight: 10
+    backgroundChangedWeight: 15
+  - displayName: konnyaku
+    type: -1
+    prefab: {fileID: 7578132298355992353, guid: 22d941c7b86096d4487ddce4a1923176, type: 3}
+    normalWeight: 5
+    bgmChangedWeight: 5
+    backgroundChangedWeight: 5
+  - displayName: konnyaku
+    type: -1
+    prefab: {fileID: 7578132298355992353, guid: 22d941c7b86096d4487ddce4a1923176, type: 3}
+    normalWeight: 3
+    bgmChangedWeight: 3
+    backgroundChangedWeight: 3
+  - displayName: kurisumasu
+    type: -1
+    prefab: {fileID: 6100000002, guid: a81c37a968a34bd8990b242688fb0546, type: 3}
+    normalWeight: 5
+    bgmChangedWeight: 10
+    backgroundChangedWeight: 5
+  - displayName: kutusita
+    type: 4
+    prefab: {fileID: 3999810401556062588, guid: 417d69e8c2ed55a4e812a3dfe93ac534, type: 3}
+    normalWeight: 5
+    bgmChangedWeight: 10
+    backgroundChangedWeight: 5
+  - displayName: tankutoppu
+    type: 3
+    prefab: {fileID: 1182085386216357941, guid: ebf6ce1137fdb734dad4a9dc50ea354b, type: 3}
+    normalWeight: 5
+    bgmChangedWeight: 10
+    backgroundChangedWeight: 5
+  - displayName: hanabi
+    type: -1
+    prefab: {fileID: 9062744554055860271, guid: a0747fea60878804f97dfafb748701de, type: 3}
+    normalWeight: 5
+    bgmChangedWeight: 15
+    backgroundChangedWeight: 40

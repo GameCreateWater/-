@@ -1,0 +1,57 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 205af9bcf3314e9aaa2e64b1900bd8cd, type: 3}
+  m_Name: EnemySpawnTable
+  m_EditorClassIdentifier: Assembly-CSharp::EnemySpawnTable
+  entries:
+  - displayName: Surfer Enemy
+    type: 0
+    enemyPrefab: {fileID: 4013575894273986695, guid: cdb5982d8ae8dae478660283cc395a16, type: 3}
+    targetAvatar: {fileID: 9000000, guid: 723442dac704cf940accddbb923bb8b0, type: 3}
+    walkMotion: {fileID: -2594830005207816443, guid: 723442dac704cf940accddbb923bb8b0, type: 3}
+    attackMotion: {fileID: 5618726417737676246, guid: 1b70636612890924dbc3a86c5539dd16, type: 3}
+    ascendMotion: {fileID: 2848288395257540011, guid: 723442dac704cf940accddbb923bb8b0, type: 3}
+  - displayName: sport
+    type: 3
+    enemyPrefab: {fileID: 4013575894273986695, guid: 621d7035cbcf57349b5b80ec41836bc4, type: 3}
+    targetAvatar: {fileID: 9000000, guid: 723442dac704cf940accddbb923bb8b0, type: 3}
+    walkMotion: {fileID: -2594830005207816443, guid: 723442dac704cf940accddbb923bb8b0, type: 3}
+    attackMotion: {fileID: 5618726417737676246, guid: 1b70636612890924dbc3a86c5539dd16, type: 3}
+    ascendMotion: {fileID: 2848288395257540011, guid: 723442dac704cf940accddbb923bb8b0, type: 3}
+  - displayName: Halloween
+    type: 1
+    enemyPrefab: {fileID: 4013575894273986695, guid: bfbb5636cf69a6945835c69eca2dc14c, type: 3}
+    targetAvatar: {fileID: 9000000, guid: 723442dac704cf940accddbb923bb8b0, type: 3}
+    walkMotion: {fileID: -2594830005207816443, guid: 723442dac704cf940accddbb923bb8b0, type: 3}
+    attackMotion: {fileID: 5618726417737676246, guid: 1b70636612890924dbc3a86c5539dd16, type: 3}
+    ascendMotion: {fileID: 2848288395257540011, guid: 723442dac704cf940accddbb923bb8b0, type: 3}
+  - displayName: Pirate
+    type: 2
+    enemyPrefab: {fileID: 4013575894273986695, guid: ea05de84f3253414ca7178b9998f3213, type: 3}
+    targetAvatar: {fileID: 9000000, guid: 723442dac704cf940accddbb923bb8b0, type: 3}
+    walkMotion: {fileID: -2594830005207816443, guid: 723442dac704cf940accddbb923bb8b0, type: 3}
+    attackMotion: {fileID: 5618726417737676246, guid: 1b70636612890924dbc3a86c5539dd16, type: 3}
+    ascendMotion: {fileID: 2848288395257540011, guid: 723442dac704cf940accddbb923bb8b0, type: 3}
+  - displayName: none
+    type: -1
+    enemyPrefab: {fileID: 4013575894273986695, guid: 75eabe786b21033488112f86ebd1fcd1, type: 3}
+    targetAvatar: {fileID: 9000000, guid: acb81781a098a834a9eaf77119470ad5, type: 3}
+    walkMotion: {fileID: -2594830005207816443, guid: 723442dac704cf940accddbb923bb8b0, type: 3}
+    attackMotion: {fileID: 6396828155121186910, guid: e0197a7c486f6df47821f95fea76b5af, type: 3}
+    ascendMotion: {fileID: 2848288395257540011, guid: 723442dac704cf940accddbb923bb8b0, type: 3}
+  - displayName: xMas
+    type: 4
+    enemyPrefab: {fileID: 4230190194626193700, guid: 36510aedae59f4e4992ed57b3a2f87e4, type: 3}
+    targetAvatar: {fileID: 9000000, guid: acb81781a098a834a9eaf77119470ad5, type: 3}
+    walkMotion: {fileID: -2594830005207816443, guid: e0197a7c486f6df47821f95fea76b5af, type: 3}
+    attackMotion: {fileID: 6396828155121186910, guid: e0197a7c486f6df47821f95fea76b5af, type: 3}
+    ascendMotion: {fileID: 2848288395257540011, guid: e0197a7c486f6df47821f95fea76b5af, type: 3}
