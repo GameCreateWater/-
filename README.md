@@ -4,9 +4,25 @@
 制作期間：3日間　2026年8月1日～8月3日
           1か月　2026年9月～10月
 制作人数：12人
-担当箇所
-・スコア上昇によるBGMや背景の変化　BackGroundChanger
-・アイテムの黄色い枠表示
-・ScriptTableObjectを使ったアイテムと敵の管理　DecoItemTable　EnemySpawnTable
 
-その他コードはCodexのコード生成で基盤を作成し、仕様に合うように修正・改良を加えました。
+大半のコードはCodexのコード生成で基盤を作成し、仕様に合うように修正・改良を加えました。
+担当箇所
+・スコア上昇によるBGMや背景の変化　BackGroundChanger DecorationBgmController SpotLightMove
+DecorationBgmControllerで現在のスコアを取得、指定した数値を超えていればメソッドを呼び出しBGMを再生し、同じオブジェクトについているBackGroundChangerのenabledをtrueに、SpotLightMoveのついたオブジェクトのSetActiveもtrueにして派手な演出を開始します。
+SpotLightMoveではステージのColliderを取得し、それのBoundsを参照してRandom関数で移動地点を決めています。
+移動完了ごとに色を変えることで常に視覚を刺激できる演出を作り、騒がしい雰囲気を作る要素になれるよう工夫しました。
+
+・アイテムの黄色い枠表示　ItemPinCreate
+アイテムの黄色い枠はShaderGraphを使い、指定されたLayerのオブジェクトのみ出るように設定しています。
+ItemPinCreateではプレイヤーの一定範囲内に入った時と出た時にLayerを変更し、枠のON・OFFをしています。
+
+・ScriptTableObjectを使ったアイテムと敵の管理　DecoItemTable　EnemySpawnTable
+敵とアイテムのデータをListとしてTableに保存し管理することで新しい要素の追加や削除、変更を簡単にできるようにしました。
+アイテムは墓に当てた時に出る敵の装飾タイプ、出現確率、生成オブジェクトのPrefabを管理しています。
+
+最初の３日間の開発でAiに頼りすぎたため1つのメソッドに複数の処理が入っていたり、コードが長文になってしまうなど大半のコードが再利用性や可動性がなっていました。
+改良や修正時には無駄な処理を省き、メソッドの処理を複数に分割して仕様に合うように変更していきました。
+
+この開発ではコードの解析とアイテムなど種類が多い物の管理方法についての技術を身に着けることができました。
+
+
